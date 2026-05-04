@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-jbl-bg: #0B1F33;
+  --color-jbl-cta: #00B7EB;
+  --color-jbl-cta-hover: #1E5F9E;
+  --color-jbl-text: #C9D1D9;
+  --color-jbl-light: #E5E7EB;
+  --color-jbl-white: #FFFFFF;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-jbl-bg text-jbl-text font-sans selection:bg-jbl-cta/30 selection:text-jbl-white;
+  }
+}
